@@ -8,7 +8,7 @@ cask "yasm" do
   desc "PRE-ALPHA zero-knowledge password manager; may lose data, do not rely on it"
   homepage "https://github.com/rszabo50/homebrew-yasm"
 
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "yasm.app"
 
